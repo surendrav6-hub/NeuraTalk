@@ -1,0 +1,15 @@
+erDiagram
+    COMPANIES ||--o{ USERS : has
+    COMPANIES ||--o{ CHATHISTORY : has
+    COMPANIES ||--o{ DOCUMENTS : has
+    COMPANIES ||--o{ APIKEYS : has
+    COMPANIES ||--o{ USAGE : has
+    COMPANIES ||--o{ BILLING : has
+    COMPANIES ||--o{ AI_MODELS : has
+    COMPANIES ||--o{ PIPELINES : has
+    COMPANIES ||--o{ PROJECTS : has
+    USERS ||--o{ CHATHISTORY : creates
+    USERS ||--o{ DOCUMENTS : uploads
+    USERS ||--o{ APIKEYS : owns
+    USERS ||--o{ USAGE : generates
+    USERS ||--o{ BILLING : pays
